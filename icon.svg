@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="110" fill="#7c3aed"/>
+<rect x="56" y="150" width="400" height="220" rx="36" fill="#111827"/>
+<g fill="#fff">
+<rect x="86" y="185" width="52" height="42" rx="10"/><rect x="152" y="185" width="52" height="42" rx="10"/>
+<rect x="218" y="185" width="52" height="42" rx="10"/><rect x="284" y="185" width="52" height="42" rx="10"/>
+<rect x="350" y="185" width="52" height="42" rx="10"/>
+<rect x="86" y="245" width="52" height="42" rx="10"/><rect x="152" y="245" width="52" height="42" rx="10"/>
+<rect x="218" y="245" width="52" height="42" rx="10"/><rect x="284" y="245" width="52" height="42" rx="10"/>
+<rect x="350" y="245" width="52" height="42" rx="10"/></g>
+<rect x="152" y="305" width="208" height="42" rx="12" fill="#22c55e"/>
+<text x="256" y="115" font-size="72" font-weight="bold" fill="#fff" text-anchor="middle" font-family="sans-serif">MEGA</text>
+</svg>
