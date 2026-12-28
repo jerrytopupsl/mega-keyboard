@@ -1,0 +1,3 @@
+{"name":"Mega Keyboard","short_name":"Mega KB","start_url":".",
+"display":"standalone","background_color":"#1e1b4b","theme_color":"#7c3aed",
+"icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
